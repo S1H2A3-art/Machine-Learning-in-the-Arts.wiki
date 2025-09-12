@@ -1,4 +1,6 @@
 
+## Responses to questions in _A People's Guide to AI_
+
 ### When you hear the words “Artificial Intelligence”, what are the first four things that come to your mind?
 
 - consciousness
@@ -39,8 +41,6 @@ AI becomes harmful when its development contradicts its original purpose of eman
 ### Use the prompts below to help design an AI system.
 
 || | 
-
-
 |--------|-----------------------------|
 | WHAT PROBLEM<br>ARE YOU TRYING<br>TO ADDRESS ? | As a person who has on average around 700 unread emails, I have always been worried that I might miss out on something important. | 
 | HOW CAN AI HELP<br>SOLVE THIS ISSUE? | AI could help by filtering and analyzing the unread emails to sort them out into groups based on how urgent/important each message is| 
@@ -51,3 +51,13 @@ AI becomes harmful when its development contradicts its original purpose of eman
 ### Use the box below to design your prototype system.
 
 ![Untitled Notebook (2)-2](https://github.com/user-attachments/assets/3e476ebf-b29c-4266-9761-625e5795a0ca)
+
+## Image Classification Experimentation
+
+<img width="1744" height = "400" alt="Artboard 1" src="https://github.com/user-attachments/assets/fe815e94-168a-4fa2-a12b-5df517a78f19" />
+
+With this group of pig images, I aimed to investigate how lighting affects the accuracy of image recognition by varying the darkness/brightness of an image as a controlled variable. Based on the results, a very apparent linear negative correlation exists between the darkness of an image and the confidence level of the image recognition function. Despite uncontrolled factors like differing composition and texture, which may influence the result to some degree, it is likely true that the accuracy of the image recognition function is negatively affected by the simple fact of it being darker. This result is also reasonable because a darker image typically hides more details and conveys less information about the subject matter.
+
+<img width="1314" height="920" alt="Artboard 2" src="https://github.com/user-attachments/assets/6e60c13b-31c3-4ad2-9853-37178f1dc936" />
+
+With the helmet images, I wanted to test how color affects the accuracy of image recognition. From the first three results, we can infer that there isn't much of a difference in the program's ability to recognize the same object in different colors. The exception happens when more colors are added, in the case of image 5, when more textures are added, in the case of image 4, or when a color is actually tied to an essential property of the object or another object, in the case of image 6 where the program had a more difficult time deciphering the object probably because whiteness is a crucial property of an astronaut's helmet. 
