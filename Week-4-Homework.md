@@ -1,4 +1,6 @@
-_Experiment with Motion and Geometry_ by Scott Eaton
+**Link to Project:** https://shawnqiu6.wordpress.com/2025/09/26/introduction-to-machine-learning-in-the-arts-week-2-body-segmentation-experiment/
+
+# _Experiment with Motion and Geometry_ by Scott Eaton
 
 ## What type of machine learning models did the creator use?
 
